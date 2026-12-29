@@ -1,0 +1,15 @@
+CLIENT DISCUSSION MEETING
+
+The team discussed the client's requirements for a new management application.
+
+The client requested a simple dashboard with user login functionality.
+
+Ankit will prepare the dashboard prototype.
+
+Diya is responsible for preparing the requirement document.
+
+The team decided to use SQLite as the database.
+
+The prototype must be completed by 7 January 2027.
+
+The client review meeting is scheduled for 10 January 2027.

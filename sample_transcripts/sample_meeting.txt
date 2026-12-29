@@ -1,0 +1,20 @@
+
+PROJECT PLANNING MEETING
+
+The team discussed the upcoming project.
+
+The team decided to use Python for development.
+
+Diya will prepare the documentation.
+
+Ankit will complete the frontend.
+
+Rohan is responsible for testing.
+
+The project must be completed by 10 January 2027.
+
+The documentation submission deadline is 5 January 2027.
+
+The team agreed to review the project next Monday.
+
+The new project design was approved.

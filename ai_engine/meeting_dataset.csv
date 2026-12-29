@@ -1,0 +1,251 @@
+sentence,category
+Diya will prepare the project documentation.,action
+Ankit will complete the frontend development.,action
+Rohan is responsible for software testing.,action
+The team will submit the report by Friday.,action
+Priya will design the presentation slides.,action
+The developer will fix the login issue.,action
+Ankit will update the database schema.,action
+Rohan will prepare the testing report.,action
+Diya will coordinate with the design team.,action
+The team will review the project next week.,action
+The marketing team will prepare a campaign.,action
+The manager will contact the client.,action
+Priya will update the project timeline.,action
+The developers will complete the API integration.,action
+Rohan will verify the application performance.,action
+The team will conduct a final review.,action
+Ankit will upload the source code.,action
+Diya will share the meeting notes.,action
+The designer will create a new dashboard.,action
+The team will prepare the final demonstration.,action
+The development team will finish the authentication module.,action
+Priya will send the updated proposal to the client.,action
+Ankit needs to complete the payment integration.,action
+Rohan will check the application for bugs.,action
+The project manager will assign tasks to the team.,action
+Diya will organize the next project meeting.,action
+The team needs to update the documentation.,action
+The frontend developer will improve the navigation menu.,action
+The backend team will optimize the database queries.,action
+The testing team will verify the latest software build.,action
+Priya is responsible for preparing the budget report.,action
+Ankit will create the required database tables.,action
+The team will deploy the application next Monday.,action
+Rohan needs to prepare test cases for the new feature.,action
+The designer will share the revised interface.,action
+The developers will implement the search functionality.,action
+Diya will collect feedback from the participants.,action
+The team must complete the assigned tasks before the deadline.,action
+The administrator will provide access to the new system.,action
+The technical team will configure the application server.,action
+Priya will review the updated presentation.,action
+Ankit will investigate the reported software bug.,action
+The team will prepare a progress report.,action
+Rohan will test the mobile application.,action
+The project lead will schedule individual discussions.,action
+The developers need to improve the loading speed.,action
+Diya will distribute the meeting minutes.,action
+The team will complete the pending documentation.,action
+The support team will respond to customer queries.,action
+The engineer will install the latest software update.,action
+The team approved the new design.,decision
+The team decided to use Python.,decision
+The database selection was finalized.,decision
+The company agreed to extend the deadline.,decision
+The team selected React for frontend development.,decision
+The project will use MySQL as its database.,decision
+The manager approved the proposed budget.,decision
+The team decided to postpone the launch.,decision
+The client accepted the revised proposal.,decision
+The team agreed to conduct weekly meetings.,decision
+The development team selected Flask for the backend.,decision
+The new feature was approved by the manager.,decision
+The team chose cloud hosting for deployment.,decision
+The project deadline was officially confirmed.,decision
+The committee approved the final presentation.,decision
+The team decided to remove the unused feature.,decision
+The company selected a new service provider.,decision
+The proposed workflow was accepted.,decision
+The team agreed to follow the revised schedule.,decision
+The project scope was finalized.,decision
+The team decided to prioritize customer feedback.,decision
+The manager approved the additional development resources.,decision
+The company agreed to adopt the new software.,decision
+The team selected PostgreSQL for data storage.,decision
+The client confirmed the final requirements.,decision
+The committee decided to organize another review.,decision
+The team approved the revised project plan.,decision
+The developers agreed to use an agile workflow.,decision
+The management chose the second proposal.,decision
+The team decided to release the update in January.,decision
+The project lead approved the task distribution.,decision
+The team agreed to use automated testing.,decision
+The company finalized its partnership with the vendor.,decision
+The client selected the premium service package.,decision
+The team decided to redesign the dashboard.,decision
+The proposed budget was accepted by management.,decision
+The team confirmed the new meeting schedule.,decision
+The developers chose to replace the existing framework.,decision
+The manager approved the hiring request.,decision
+The team agreed to conduct a user survey.,decision
+The final product design was approved.,decision
+The organization decided to expand the project.,decision
+The team selected the most suitable candidate.,decision
+The company approved the security upgrade.,decision
+The project committee finalized the implementation strategy.,decision
+The team decided to continue with the current approach.,decision
+The client agreed to the updated payment terms.,decision
+The board approved the annual development plan.,decision
+The team confirmed the selected project architecture.,decision
+The department decided to introduce a new workflow.,decision
+The project may be delayed.,risk
+The testing process is behind schedule.,risk
+There is a risk of missing the deadline.,risk
+The server may fail during deployment.,risk
+The project faces a shortage of resources.,risk
+The current budget may not be sufficient.,risk
+The software could experience performance issues.,risk
+The delivery date may be affected by delays.,risk
+There is a concern about data security.,risk
+The project may exceed its estimated cost.,risk
+The team is concerned about the server capacity.,risk
+The development schedule is at risk.,risk
+The system may become unavailable during migration.,risk
+There could be compatibility issues with older devices.,risk
+The project is facing unexpected technical difficulties.,risk
+The client may reject the current design.,risk
+The team might not complete testing on time.,risk
+There is a possibility of data loss.,risk
+The application may not support all browsers.,risk
+The project deadline may be missed.,risk
+The lack of resources could affect project delivery.,risk
+The server capacity may be insufficient for increased traffic.,risk
+There is a possibility of unexpected maintenance costs.,risk
+The integration process could introduce security vulnerabilities.,risk
+The project may face delays due to vendor dependencies.,risk
+The application performance could decrease under heavy traffic.,risk
+The team is concerned about the reliability of the external API.,risk
+The software release may be postponed because of technical problems.,risk
+There is a risk of exceeding the allocated budget.,risk
+The system migration could disrupt existing services.,risk
+The project could be affected by staff availability.,risk
+The database may not handle the expected workload.,risk
+The team may struggle to meet the revised schedule.,risk
+There is a concern about incomplete security testing.,risk
+The deployment could fail if the configuration is incorrect.,risk
+The project may experience additional development costs.,risk
+The third-party service could become unavailable.,risk
+The current infrastructure may not support future expansion.,risk
+The team is worried about the approaching deadline.,risk
+There could be delays because of pending client feedback.,risk
+The software may contain undiscovered defects.,risk
+The project could face compliance-related challenges.,risk
+There is a risk of inaccurate data during migration.,risk
+The new update may affect existing application features.,risk
+The team may not have enough time for final testing.,risk
+The vendor's delayed delivery could affect the project.,risk
+The application could experience unexpected downtime.,risk
+There is a concern about increasing maintenance requirements.,risk
+The project may be delayed due to external dependencies.,risk
+The current solution might not meet performance expectations.,risk
+The client approval is still pending.,issue
+The API integration is blocked.,issue
+The requirements are unclear.,issue
+The team is waiting for the final design.,issue
+The database issue remains unresolved.,issue
+The required information has not been received.,issue
+The testing results need clarification.,issue
+The access permission is still pending.,issue
+The team is unable to access the server.,issue
+The payment confirmation is yet to be received.,issue
+The project requirements need clarification.,issue
+The deployment process is blocked.,issue
+The final report has not been submitted.,issue
+The team is waiting for approval from management.,issue
+The software bug is still unresolved.,issue
+The client feedback has not been received.,issue
+The required documents are missing.,issue
+The team cannot proceed without authorization.,issue
+The server configuration is still incomplete.,issue
+The issue needs further investigation.,issue
+The login problem has not been resolved.,issue
+The team is waiting for database access.,issue
+The client has not confirmed the requirements.,issue
+The final design is yet to be approved.,issue
+The payment gateway integration remains incomplete.,issue
+The required software license has not been provided.,issue
+The team needs clarification about the project scope.,issue
+The testing environment is currently unavailable.,issue
+The API documentation is missing.,issue
+The application is unable to connect to the database.,issue
+The approval process is still pending.,issue
+The team is waiting for the vendor's response.,issue
+The reported error has not been fixed.,issue
+The project requirements are not yet finalized.,issue
+The required access permission has not been provided.,issue
+The deployment credentials are unavailable.,issue
+The team has not received the updated files.,issue
+The database connection problem remains unresolved.,issue
+The client has not responded to the proposal.,issue
+The development team is blocked by an external dependency.,issue
+The testing process cannot continue without the latest build.,issue
+The team is waiting for confirmation from the manager.,issue
+The issue with the user interface is still pending.,issue
+The required configuration details are unclear.,issue
+The software installation has not been completed.,issue
+The team is unable to reproduce the reported error.,issue
+The final approval is yet to be confirmed.,issue
+The access request has not been processed.,issue
+The team needs additional information before proceeding.,issue
+The technical issue is awaiting further investigation.,issue
+The team discussed weekly progress.,discussion
+The meeting covered project updates.,discussion
+The participants discussed the new requirements.,discussion
+The team reviewed the current development status.,discussion
+The discussion focused on improving performance.,discussion
+The team talked about the client feedback.,discussion
+The participants shared their suggestions.,discussion
+The meeting included a discussion about the budget.,discussion
+The team discussed possible improvements.,discussion
+The manager explained the project objectives.,discussion
+The team reviewed the previous meeting notes.,discussion
+The participants discussed the upcoming launch.,discussion
+The meeting focused on team coordination.,discussion
+The developers discussed the application architecture.,discussion
+The team talked about the testing strategy.,discussion
+The discussion covered customer satisfaction.,discussion
+The participants reviewed the project timeline.,discussion
+The team discussed the marketing strategy.,discussion
+The meeting covered the latest business updates.,discussion
+The group discussed the available solutions.,discussion
+The team discussed the challenges faced during development.,discussion
+The participants shared updates about their assigned work.,discussion
+The meeting focused on the upcoming product release.,discussion
+The developers discussed different database options.,discussion
+The team reviewed customer expectations.,discussion
+The discussion covered the current project workflow.,discussion
+The participants exchanged ideas about the new feature.,discussion
+The meeting included a review of the design concepts.,discussion
+The team discussed ways to improve communication.,discussion
+The manager presented an overview of the project.,discussion
+The participants discussed the latest industry trends.,discussion
+The team reviewed the application interface.,discussion
+The discussion focused on improving team productivity.,discussion
+The meeting covered the progress of ongoing tasks.,discussion
+The developers discussed the technical requirements.,discussion
+The team talked about future project opportunities.,discussion
+The participants reviewed the available resources.,discussion
+The meeting focused on understanding user needs.,discussion
+The team discussed the feedback received from customers.,discussion
+The manager explained the updated project objectives.,discussion
+The discussion covered the proposed system architecture.,discussion
+The participants shared their views on the new workflow.,discussion
+The team reviewed the project's overall performance.,discussion
+The meeting included a discussion about resource planning.,discussion
+The developers discussed possible interface improvements.,discussion
+The team explored different approaches to the problem.,discussion
+The participants discussed the next development phase.,discussion
+The meeting covered the latest testing updates.,discussion
+The team discussed the progress of the implementation.,discussion
+The group reviewed the main points of the presentation.,discussion

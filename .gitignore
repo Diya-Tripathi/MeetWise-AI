@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database files
+*.db
+*.sqlite3
+
+# Environment secrets
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+.DS_Store
+
+#Local backup and generated output
+app_backup.py
+meeting_minutes.pdf

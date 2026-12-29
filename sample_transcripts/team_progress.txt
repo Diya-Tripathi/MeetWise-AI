@@ -1,0 +1,15 @@
+TEAM PROGRESS MEETING
+
+The team met to discuss the progress of the software development project.
+
+Ankit completed the frontend development.
+
+Diya will prepare the project documentation.
+
+Rohan will complete the software testing by 8 January 2027.
+
+The team decided to use Python and Streamlit for the application.
+
+The team agreed to review the project on 5 January 2027.
+
+The project must be submitted by 12 January 2027.
